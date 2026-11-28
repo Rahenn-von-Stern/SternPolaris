@@ -95,7 +95,7 @@
 
 ## 문제가 생기면
 
-[Issues](../../issues)에 남겨 주십시오. 봇 프로그램 기록 창의 내용을 함께 붙여 주시면 빨리 찾을 수 있습니다.
+[Issues](../../issues)에 남겨 주십시오. 봇 프로그램 기록 창의 내용을 함께 붙여 주시면 빨리 찾을 수 있습니다.\
 (기록에 **Client Secret 같은 키가 보이면 꼭 가리고** 올려 주십시오.)
 
 ---
@@ -116,7 +116,7 @@
 
 ## 만드신 분
 
-**라헨 (Rahenn von Stern)** — 슈테른 공작가의 주인이시자, 치지직·씨미에서 방송하시는 분입니다.
+**라헨 (Rahenn von Stern)** — 슈테른 공작가의 주인이시자, 치지직·씨미에서 방송을 진행하실 분입니다.
 
 - 치지직: [Rahenn 채널](https://chzzk.naver.com/762fa6f9afb1a2192e8e906b2510e3ee)
 - 씨미: [@rahenn_von_stern](https://ci.me/@rahenn_von_stern/live)
